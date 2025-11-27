@@ -1,0 +1,8 @@
+fastapi==0.122.0
+pydantic==2.12.5
+uvicorn==0.38.0
+numpy==1.26.4
+qiskit==2.2.3
+qiskit-algorithms==0.4.0
+qiskit-finance==0.4.1
+qiskit-optimization==0.7.0
